@@ -42,7 +42,7 @@
         "ts-jest": "~29.4.15"
     },
     "engines": {
-        "node": ">=24.0.0",
+        "node": ">=22.21.1",
         "pnpm": ">=12.4.1"
     },
     "publishConfig": {

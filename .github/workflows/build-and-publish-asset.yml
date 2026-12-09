@@ -13,7 +13,7 @@ permissions: {}
 jobs:
   call-master-asset-build:
     if: github.event.pull_request.merged == true
-    uses: terascope/workflows/.github/workflows/asset-build-and-publish.yml@f1f93fb5acc1fd53fa9e36bc2b2d7453a6261f3b
+    uses: terascope/workflows/.github/workflows/asset-build-and-publish.yml@3f364813e02f0a42f32f67bb356873f13c756db0
     with:
       teraslice-cli-version: ${{ startsWith(github.base_ref, 'release/file-assets-v') && 'prerelease' || 'latest' }}
     permissions:
